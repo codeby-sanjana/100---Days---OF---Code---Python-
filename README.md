@@ -39,6 +39,8 @@ I am a 1st-year B.Tech AI & ML student starting from absolute zero. I am coding 
 * **Day 33:** Python Dictionaries ➡️ [View Code](day33.py)
 * **Day 34:**  Dictionary Methods ➡️ [View Code](day34.py)
 *  **Day 35:** Python-else in Loop➡️ [View Code](day35.py)
+*  **Day 36:** Exception handling ➡️ [View Code](day36.py)
+  
   
   
   
