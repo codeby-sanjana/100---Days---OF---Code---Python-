@@ -41,6 +41,7 @@ I am a 1st-year B.Tech AI & ML student starting from absolute zero. I am coding 
 *  **Day 35:** Python-else in Loop➡️ [View Code](day35.py)
 *  **Day 36:** Exception handling ➡️ [View Code](day36.py)
 *  **Day 37:** Finally Keyword ➡️ [View Code](day37.py)
+*  **Day 37:** Raising costum values ➡️ [View Code](day37.py)
   
   
   
